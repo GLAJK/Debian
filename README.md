@@ -56,7 +56,7 @@ vainfo                 # VA-API hardware video decoding
 systemctl get-default  # graphical.target
 ```
 
-Matching shell, terminal and system configuration lives in the [Dotfiles](https://github.com/GLAJK/Dotfiles) repository.
+Matching shell, terminal and system configuration lives in the [Dotfiles](https://github.com/GLAJK/dotfiles) repository.
 
 ## Notes
 
