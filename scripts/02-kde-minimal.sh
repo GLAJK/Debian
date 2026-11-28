@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# The arrays below are read by name (nameref) in choose_packages, which ShellCheck cannot see.
+# shellcheck disable=SC2034
 # Minimal KDE Plasma desktop with optional debloating.
 set -Eeuo pipefail
 SCRIPT_DIR=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
