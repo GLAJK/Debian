@@ -1,6 +1,6 @@
 # Debian KDE Setup
 
-[![lint](https://github.com/GLAJK/Debian/actions/workflows/lint.yml/badge.svg)](https://github.com/GLAJK/Debian/actions/workflows/lint.yml)
+[![lint](https://github.com/GLAJK/debian/actions/workflows/lint.yml/badge.svg)](https://github.com/GLAJK/debian/actions/workflows/lint.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Interactive scripts that turn a fresh Debian netinstall into a lean KDE Plasma desktop tuned for AMD hardware. Every optional choice is a prompt, every system file is backed up before it is touched, and every step can be re-run safely.
