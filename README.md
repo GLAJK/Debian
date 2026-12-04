@@ -15,7 +15,7 @@ Interactive scripts that turn a fresh Debian netinstall into a lean KDE Plasma d
 
 ## Requirements
 
-- Debian 12 or newer, installed from the **netinst** image with only *standard system utilities* selected (no desktop environment).
+- Debian 13 (Trixie), installed from the **netinst** image with only *standard system utilities* selected (no desktop environment). Tested on Debian 13 with an AMD CPU and GPU. Debian 12 should work but is untested, and some optional packages such as `eza` and `fastfetch` are not available there.
 - An AMD CPU and/or GPU.
 - A working internet connection.
 
